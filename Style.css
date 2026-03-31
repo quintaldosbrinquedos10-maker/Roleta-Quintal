@@ -1,0 +1,189 @@
+/* Cores da Marca */
+:root {
+  --amarelo-fundo: #FFEB3B;
+  --rosa-quintal: #EC407A;
+  --azul-quintal: #1A237E;
+  --laranja-borda: #FB8C00;
+  --branco: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Comic Sans MS', 'Courier New', cursive, sans-serif; /* Fonte amigável */
+}
+
+body {
+  background-color: var(--amarelo-fundo);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden; /* Impede scroll durante animação */
+}
+
+.app-container {
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* Roleta */
+.roulette-container {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  margin-bottom: 20px;
+}
+
+#roulette {
+  border: 10px solid var(--laranja-borda);
+  border-radius: 50%;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.pointer {
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 40px;
+  color: #F44336; /* Vermelho para o ponteiro */
+  z-index: 10;
+}
+
+/* Botão */
+#spin-btn {
+  background-color: var(--rosa-quintal);
+  color: var(--branco);
+  border: none;
+  padding: 15px 40px;
+  font-size: 22px;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+  transition: transform 0.1s, background-color 0.2s;
+  width: 100%;
+}
+
+#spin-btn:active {
+  transform: translateY(3px);
+  background-color: #D81B60;
+}
+
+#spin-btn:disabled {
+  background-color: #BDBDBD;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Modal (Pop-up) */
+.modal {
+  display: none; /* Escondido por padrão */
+  position: fixed;
+  z-index: 100;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.modal.show {
+  display: flex;
+  opacity: 1;
+}
+
+.modal-content {
+  background-color: var(--branco);
+  padding: 30px;
+  border-radius: 20px;
+  width: 85%;
+  max-width: 350px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  transform: scale(0.7);
+  transition: transform 0.3s ease;
+}
+
+.modal.show .modal-content {
+  transform: scale(1);
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  color: #aaa;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#modal-title {
+  color: var(--azul-quintal);
+  margin-bottom: 15px;
+}
+
+#modal-prize-text {
+  font-size: 24px;
+  color: var(--rosa-quintal);
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.prize-icon {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.instruction {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Seção do Google Review */
+#google-review-section {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 2px dashed #ddd;
+}
+
+.hidden {
+  display: none;
+}
+
+.review-btn {
+  display: inline-block;
+  background-color: var(--azul-quintal);
+  color: var(--branco);
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: background-color 0.2s;
+}
+
+.review-btn:hover {
+  background-color: #000051;
+}

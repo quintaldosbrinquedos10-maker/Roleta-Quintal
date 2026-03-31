@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Roleta Quintal dos Brinquedos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <img src="https://files.oaiusercontent.com/file-K1F3R4S7G8H2J1K9L0P3Q2R1?se=2024-05-24T12%3A00%3A00Z&sp=r&sv=2023-11-03&sr=b&rscc=max-age%3D604800%2C%20immutable&rscd=attachment%3B%20filename%3Dquintal_logo_sem_fundo.png" alt="Quintal dos Brinquedos" class="logo">
+
+        <div class="roulette-container">
+            <div class="pointer">▼</div>
+            <canvas id="roulette" width="300" height="300"></canvas>
+        </div>
+
+        <button id="spin-btn">GIRAR RODA</button>
+    </div>
+
+    <div id="result-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="confetti-container" id="confetti-effect"></div>
+            <h2 id="modal-title">PARABÉNS! 🎉</h2>
+            <div class="prize-icon">🎁</div>
+            <p id="modal-prize-text"></p>
+            <p class="instruction">Mostre esta tela no caixa para retirar seu prêmio.</p>
+            
+            <div id="google-review-section" class="hidden">
+                <hr>
+                <p><strong>Quer ganhar MAIS UMA MASSINHA EXTRA?</strong></p>
+                <p>Avalie nossa loja no Google agora!</p>
+                <a href="SUO_LINK_DO_GOOGLE_AQUI" target="_blank" class="review-btn" id="review-link">AVALIAR NO GOOGLE</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
